@@ -76,6 +76,10 @@ Di [Blynk.Console](https://blynk.cloud/) → **Developer Zone → Templates → 
 
 ### 2. Saran Layout Dashboard
 
+Contoh dashboard yang sudah jadi:
+
+![Contoh dashboard Blynk](img/blynk-dashboard.png)
+
 Tata widget di **Web Dashboard** / **Mobile** kira-kira begini:
 
 ```
@@ -173,6 +177,7 @@ VIBRATION_INFERENCE_BLYNK_APP/
 ├── img/
 │   ├── wiring.png
 │   ├── ei-impulse.png
+│   ├── blynk-dashboard.png           # Contoh dashboard Blynk
 │   ├── result-diam.png
 │   └── result-anomali.png
 └── README.md
